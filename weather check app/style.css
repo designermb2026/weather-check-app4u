@@ -8,13 +8,13 @@
 body{
 
     background: #222;
-    min-height: 100vh;
+    min-height: 100dvh;
     display: flex;
     justify-content: center;
     align-items: center;
 }
 .card{
-    width:90%;
+    width:100%;
     max-width:470px;
     background: linear-gradient(135deg, #00feba ,#5b548a);
     color: #fff;
